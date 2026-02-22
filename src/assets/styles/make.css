@@ -1,0 +1,279 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+.make {
+	padding-top: 60px;
+	padding-bottom: 60px;
+	padding-left: 20px;
+	padding-right: 20px;
+}
+.make__container {
+	background-color: #f3f3f3;
+	max-width: 1220px;
+	width: 100%;
+	border-radius: 45px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	position: relative;
+}
+.make__inner {
+	padding: 60px 0 60px 60px;
+}
+.make__inner__title {
+	font-weight: 500;
+	font-size: 30px;
+	line-height: 100%;
+	color: #000000;
+	margin-bottom: 26px;
+}
+.make__inner__descr {
+	font-weight: 400;
+	font-size: 18px;
+	line-height: 100%;
+	color: #000000;
+	max-width: 500px;
+	width: 100%;
+	margin-bottom: 26px;
+}
+.make__btn {
+	font-weight: 400;
+	font-size: 20px;
+	line-height: 28px;
+	color: #ffffff;
+	max-width: 288px;
+	width: 100%;
+	padding: 20px 0;
+	background-color: #000000;
+	border: 1px solid #000000;
+	border-radius: 14px;
+	cursor: pointer;
+	transition: all 0.3s;
+}
+
+.make__btn:hover {
+	color: #000000;
+	background-color: #f3f3f3;
+}
+.make__logo {
+	max-width: 359px;
+	width: 100%;
+	position: absolute;
+	right: 100px;
+}
+
+@media (max-width: 995px) {
+	.make {
+		padding-top: 60px;
+		padding-bottom: 60px;
+		padding-left: 20px;
+		padding-right: 20px;
+	}
+	.make__container {
+		background-color: #f3f3f3;
+		max-width: 1220px;
+		width: 100%;
+		border-radius: 45px;
+		display: flex;
+		align-items: center;
+		flex-direction: column;
+		justify-content: center;
+		position: relative;
+	}
+	.make__inner {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		padding: 60px 60px 60px 60px;
+	}
+	.make__inner__title {
+		font-weight: 500;
+		font-size: 30px;
+		line-height: 100%;
+		color: #000000;
+		margin-bottom: 26px;
+	}
+	.make__inner__descr {
+		font-weight: 400;
+		font-size: 18px;
+		line-height: 100%;
+		color: #000000;
+		max-width: 500px;
+		width: 100%;
+		margin-bottom: 26px;
+		text-align: center;
+	}
+	.make__btn {
+		font-weight: 400;
+		font-size: 20px;
+		line-height: 28px;
+		color: #ffffff;
+		max-width: 288px;
+		width: 100%;
+		padding: 20px 0;
+		background-color: #000000;
+		border: 1px solid #000000;
+		border-radius: 14px;
+		cursor: pointer;
+		transition: all 0.3s;
+	}
+
+	.make__btn:hover {
+		color: #000000;
+		background-color: #f3f3f3;
+	}
+	.make__logo {
+		max-width: 359px;
+		width: 100%;
+		position: absolute;
+		right: 100px;
+		display: none;
+	}
+}
+
+@media (max-width: 574px) {
+	.make {
+		padding-top: 30px;
+		padding-bottom: 30px;
+		padding-left: 20px;
+		padding-right: 20px;
+	}
+	.make__container {
+		background-color: #f3f3f3;
+		max-width: 1220px;
+		width: 100%;
+		border-radius: 20px;
+		display: flex;
+		align-items: center;
+		flex-direction: column;
+		justify-content: center;
+		position: relative;
+	}
+	.make__inner {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		padding: 30px 30px 30px 30px;
+	}
+	.make__inner__title {
+		font-weight: 500;
+		font-size: 30px;
+		line-height: 100%;
+		color: #000000;
+		margin-bottom: 26px;
+		max-width: 250px;
+		width: 100%;
+		text-align: center;
+	}
+	.make__inner__descr {
+		font-weight: 400;
+		font-size: 18px;
+		line-height: 100%;
+		color: #000000;
+		max-width: 500px;
+		width: 100%;
+		margin-bottom: 26px;
+		text-align: center;
+	}
+	.make__btn {
+		font-weight: 400;
+		font-size: 20px;
+		line-height: 28px;
+		color: #ffffff;
+		max-width: 288px;
+		width: 100%;
+		padding: 20px 0;
+		background-color: #000000;
+		border: 1px solid #000000;
+		border-radius: 14px;
+		cursor: pointer;
+		transition: all 0.3s;
+	}
+
+	.make__btn:hover {
+		color: #000000;
+		background-color: #f3f3f3;
+	}
+	.make__logo {
+		max-width: 359px;
+		width: 100%;
+		position: absolute;
+		right: 100px;
+		display: none;
+	}
+}
+
+@media (max-width: 400px) {
+	.make {
+		padding-top: 20px;
+		padding-bottom: 20px;
+		padding-left: 20px;
+		padding-right: 20px;
+	}
+	.make__container {
+		background-color: #f3f3f3;
+		max-width: 1220px;
+		width: 100%;
+		border-radius: 20px;
+		display: flex;
+		align-items: center;
+		flex-direction: column;
+		justify-content: center;
+		position: relative;
+	}
+	.make__inner {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		padding: 20px 20px 20px 20px;
+	}
+	.make__inner__title {
+		font-weight: 500;
+		font-size: 25px;
+		line-height: 100%;
+		color: #000000;
+		margin-bottom: 18px;
+		max-width: 200px;
+		width: 100%;
+		text-align: center;
+	}
+	.make__inner__descr {
+		font-weight: 400;
+		font-size: 16px;
+		line-height: 100%;
+		color: #000000;
+		max-width: 500px;
+		width: 100%;
+		margin-bottom: 26px;
+		text-align: center;
+	}
+	.make__btn {
+		font-weight: 400;
+		font-size: 16px;
+		line-height: 28px;
+		color: #ffffff;
+		max-width: 288px;
+		width: 100%;
+		padding: 16px 0;
+		background-color: #000000;
+		border: 1px solid #000000;
+		border-radius: 14px;
+		cursor: pointer;
+		transition: all 0.3s;
+	}
+
+	.make__btn:hover {
+		color: #000000;
+		background-color: #f3f3f3;
+	}
+	.make__logo {
+		max-width: 359px;
+		width: 100%;
+		position: absolute;
+		right: 100px;
+		display: none;
+	}
+}

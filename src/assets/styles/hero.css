@@ -1,0 +1,250 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+.hero {
+	padding-top: 35px;
+	padding-bottom: 34px;
+}
+.hero__container {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 20px;
+}
+.hero__inner {
+	max-width: 531px;
+	width: 100%;
+}
+.hero__title {
+	font-weight: 500;
+	font-size: 60px;
+	line-height: 100%;
+	color: #000000;
+	max-width: 531px;
+	width: 100%;
+	margin-bottom: 35px;
+}
+.hero__text {
+	font-weight: 400;
+	font-size: 20px;
+	line-height: 28px;
+	color: #000000;
+	max-width: 498px;
+	width: 100%;
+	margin-bottom: 35px;
+}
+.hero__btn {
+	font-weight: 400;
+	font-size: 20px;
+	line-height: 28px;
+	color: #ffffff;
+	background-color: #000000;
+	padding: 20px 0;
+	border-radius: 14px;
+	max-width: 264px;
+	width: 100%;
+	border: 1px solid #000000;
+	cursor: pointer;
+	transition: all 0.3s;
+}
+
+.hero__btn:hover {
+	color: #000000;
+	background-color: #ffffff;
+}
+.hero__logo {
+	max-width: 600px;
+	width: 100%;
+}
+
+@media (max-width: 1161px) {
+	.hero {
+		padding-top: 35px;
+		padding-bottom: 34px;
+	}
+	.hero__container {
+		display: flex;
+		align-items: center;
+		flex-direction: column;
+		justify-content: space-between;
+		gap: 20px;
+	}
+	.hero__inner {
+		max-width: 531px;
+		width: 100%;
+	}
+	.hero__title {
+		font-weight: 500;
+		font-size: 60px;
+		line-height: 100%;
+		color: #000000;
+		max-width: 531px;
+		width: 100%;
+		margin-bottom: 35px;
+	}
+	.hero__text {
+		font-weight: 400;
+		font-size: 20px;
+		line-height: 28px;
+		color: #000000;
+		max-width: 498px;
+		width: 100%;
+		margin-bottom: 35px;
+	}
+	.hero__btn {
+		font-weight: 400;
+		font-size: 20px;
+		line-height: 28px;
+		color: #ffffff;
+		background-color: #000000;
+		padding: 20px 0;
+		border-radius: 14px;
+		max-width: 264px;
+		width: 100%;
+		border: 1px solid #000000;
+		cursor: pointer;
+		transition: all 0.3s;
+	}
+
+	.hero__btn:hover {
+		color: #000000;
+		background-color: #ffffff;
+	}
+	.hero__logo {
+		max-width: 600px;
+		width: 100%;
+	}
+}
+
+@media (max-width: 551px) {
+	.hero {
+		padding-top: 35px;
+		padding-bottom: 34px;
+	}
+	.hero__container {
+		display: flex;
+		align-items: center;
+		flex-direction: column;
+		justify-content: space-between;
+		gap: 20px;
+	}
+	.hero__inner {
+		max-width: 531px;
+		width: 100%;
+	}
+	.hero__title {
+		font-weight: 500;
+		font-size: 45px;
+		line-height: 100%;
+		color: #000000;
+		max-width: 450px;
+		width: 100%;
+		margin-bottom: 20px;
+	}
+	.hero__text {
+		font-weight: 400;
+		font-size: 18px;
+		line-height: 28px;
+		color: #000000;
+		max-width: 400px;
+		width: 100%;
+		margin-bottom: 20px;
+	}
+	.hero__btn {
+		font-weight: 400;
+		font-size: 20px;
+		line-height: 28px;
+		color: #ffffff;
+		background-color: #000000;
+		padding: 16px 0;
+		border-radius: 14px;
+		max-width: 551px;
+		width: 100%;
+		border: 1px solid #000000;
+		cursor: pointer;
+		transition: all 0.3s;
+	}
+
+	.hero__btn:hover {
+		color: #000000;
+		background-color: #ffffff;
+	}
+	.hero__logo {
+		max-width: 600px;
+		width: 100%;
+	}
+}
+
+@media (max-width: 416px) {
+	.hero {
+		padding-top: 0px;
+		padding-bottom: 30px;
+	}
+	.hero__container {
+		display: flex;
+		align-items: center;
+		flex-direction: column;
+		justify-content: space-between;
+		gap: 20px;
+	}
+	.hero__inner {
+		max-width: 531px;
+		width: 100%;
+	}
+	.hero__title {
+		font-weight: 500;
+		font-size: 35px;
+		line-height: 100%;
+		color: #000000;
+		max-width: 450px;
+		width: 100%;
+		margin-bottom: 16px;
+	}
+	.hero__text {
+		font-weight: 400;
+		font-size: 16px;
+		line-height: 24px;
+		color: #000000;
+		max-width: 400px;
+		width: 100%;
+		margin-bottom: 16px;
+	}
+	.hero__btn {
+		font-weight: 400;
+		font-size: 16px;
+		line-height: 28px;
+		color: #ffffff;
+		background-color: #000000;
+		padding: 14px 0;
+		border-radius: 14px;
+		max-width: 551px;
+		width: 100%;
+		border: 1px solid #000000;
+		cursor: pointer;
+		transition: all 0.3s;
+	}
+
+	.hero__btn:hover {
+		color: #000000;
+		background-color: #ffffff;
+	}
+	.hero__logo {
+		max-width: 600px;
+		width: 100%;
+	}
+}
+
+@media (max-width: 333px) {
+	.hero__title {
+		font-weight: 500;
+		font-size: 32px;
+		line-height: 100%;
+		color: #000000;
+		max-width: 450px;
+		width: 100%;
+		margin-bottom: 16px;
+	}
+}

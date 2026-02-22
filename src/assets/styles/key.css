@@ -1,0 +1,87 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+.key {
+	padding-top: 35px;
+	padding-bottom: 70px;
+}
+.key__container {
+	overflow: hidden;
+	width: 100%;
+}
+
+.key__inner {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	margin-bottom: 16px;
+	animation: slideX 12s linear infinite;
+}
+
+.key__img {
+	animation: slide 3s ease-out infinite;
+}
+
+.key__img:nth-child(2) {
+	animation-delay: 0.3s;
+}
+.key__img:nth-child(3) {
+	animation-delay: 0.6s;
+}
+.key__img:nth-child(4) {
+	animation-delay: 0.9s;
+}
+.key__img:nth-child(5) {
+	animation-delay: 1.2s;
+}
+.key__img:nth-child(6) {
+	animation-delay: 1.5s;
+}
+
+/* Gorizontal slayder animatsiyasi */
+@keyframes slideX {
+	0% {
+		transform: translateX(0);
+	}
+	100% {
+		transform: translateX(-50%);
+	}
+}
+
+/* Vertikal hoplash animatsiyasi */
+@keyframes slideY {
+	0% {
+		transform: translateY(0);
+	}
+	50% {
+		transform: translateY(-15px);
+	}
+	100% {
+		transform: translateY(0);
+	}
+}
+
+@media (max-width: 500px) {
+	.key {
+		padding-top: 25px;
+		padding-bottom: 0px;
+	}
+}
+@media (max-width: 376px) {
+	.key {
+		padding-top: 25px;
+		padding-bottom: 0px;
+	}
+	.key__inner {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 50px;
+		margin-bottom: 16px;
+		animation: slideX 4s linear infinite;
+	}
+}

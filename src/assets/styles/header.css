@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+.container {
+	max-width: 1280px;
+	margin-left: auto;
+	margin-right: auto;
+	padding-left: 20px;
+	padding-right: 20px;
+	font-family: 'Space Grotesk', sans-serif;
+}
+
+/* header starts */
+
+.header {
+	padding-top: 60px;
+	padding-bottom: 70px;
+}
+.header__container {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 20px;
+}
+
+.header__logo {
+	display: flex;
+}
+.nav__list {
+	list-style: none;
+	max-width: 811px;
+	width: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 20px;
+}
+.nav__link {
+	font-weight: 400;
+	font-size: 20px;
+	line-height: 28px;
+	text-decoration: none;
+	color: #000000;
+	transition: all 0.3s;
+}
+.nav__link:hover {
+	opacity: 50%;
+}
+.header__btn {
+	font-weight: 400;
+	font-size: 20px;
+	line-height: 28px;
+	color: #000000;
+	padding: 20px 0;
+	text-align: center;
+	border-radius: 14px;
+	border: 1px solid #191a23;
+	background-color: transparent;
+	cursor: pointer;
+	max-width: 231px;
+	width: 100%;
+	transition: all 0.3s;
+}
+.header__btn:hover {
+	color: white;
+	background-color: #000000;
+}
+.header__menu {
+	font-size: 25px;
+	background-color: transparent;
+	border: none;
+	display: none;
+}
+
+@media (max-width: 988px) {
+	.header {
+		padding-top: 30px;
+		padding-bottom: 0px;
+	}
+	.header__container {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 20px;
+	}
+
+	.header__logo {
+		display: flex;
+		max-width: 180px;
+		width: 100%;
+	}
+	.nav__list {
+		list-style: none;
+		max-width: 811px;
+		width: 100%;
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 20px;
+		display: none;
+	}
+	.nav__link {
+		font-weight: 400;
+		font-size: 20px;
+		line-height: 28px;
+		text-decoration: none;
+		color: #000000;
+		transition: all 0.3s;
+	}
+	.nav__link:hover {
+		opacity: 50%;
+	}
+	.header__btn {
+		font-weight: 400;
+		font-size: 20px;
+		line-height: 28px;
+		color: #000000;
+		padding: 20px 0;
+		text-align: center;
+		border-radius: 14px;
+		border: 1px solid #191a23;
+		background-color: transparent;
+		cursor: pointer;
+		max-width: 231px;
+		width: 100%;
+		transition: all 0.3s;
+	}
+	.header__btn:hover {
+		color: white;
+		background-color: #000000;
+	}
+	.header__menu {
+		font-size: 22px;
+		background-color: transparent;
+		border: none;
+		display: block;
+	}
+}
+
+@media (max-width:376px) {
+	.header {
+		padding: 20px 0;
+	}
+	.header__logo {
+		max-width: 140px;
+		width: 100%;
+	}
+	.header__menu {
+		font-size: 22px;
+		background-color: transparent;
+		border: none;
+		display: block;
+	}
+}
+
+/* header end */
